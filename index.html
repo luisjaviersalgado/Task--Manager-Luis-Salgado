@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Task Manager: organiza tu día</h1>
+
+    <section class="form-section">
+      <h2>Nueva tarea</h2>
+
+      <form id="taskForm">
+        <label for="taskText">Tarea</label>
+        <input type="text" id="taskText" />
+
+        <label for="taskCategory">Categoría</label>
+        <select id="taskCategory">
+          <option value="work">💼 Trabajo</option>
+          <option value="study">📚 Estudio</option>
+          <option value="personal">🏠 Personal</option>
+          <option value="urgent">🔴💣 Urgente</option>
+          <option value="other">Otra...</option>
+        </select>
+
+        <div id="customCategoryGroup" style="display: none;">
+          <label for="customCategory">Otra categoría</label>
+          <input type="text" id="customCategory" />
+        </div>
+
+        <div id="errorMessage"></div>
+
+        <button type="submit">Agregar tarea</button>
+      </form>
+    </section>
+
+    <section>
+      <p>
+        <span id="completedCount">0</span> de
+        <span id="totalCount">0</span> tareas completadas
+      </p>
+      <button id="clearCompletedBtn" type="button">Limpiar completadas</button>
+    </section>
+
+    <section>
+      <h2>Lista de tareas</h2>
+      <div id="taskList"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
